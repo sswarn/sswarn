@@ -1,59 +1,60 @@
 
-<!-- ═══════════ PREMIUM PROFILE HEADER ═══════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:172554,65:581c87,100:06b6d4&height=280&section=header&text=SWARN%20SAH&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=INTELLIGENCE%20%E2%80%A2%20INNOVATION%20%E2%80%A2%20ENGINEERING&descSize=18&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:581c87,80:0891b2,100:22d3ee&height=280&section=header&text=SWARN%20SAH&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20CLOUD&descAlignY=60&descSize=15" alt="Swarn Sah"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&height=65&lines=Artificial+Intelligence+Enthusiast;Aspiring+AI+%26+ML+Engineer;Generative+AI+%26+LLM+Engineering;Cloud+Computing+%26+DevOps;Full-Stack+Software+Development;Building+the+Intelligent+Future"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&height=65&lines=Aspiring+AI+%26+ML+Engineer;Generative+AI+%26+LLM+Enthusiast;Exploring+Agentic+AI+Systems;Cloud+Computing+%26+DevOps;Intelligent+Software+Engineering;Engineering+the+Future+with+AI" alt="Professional interests"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=sswarn&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/sswarn?style=for-the-badge&logo=github&color=581c87"/>
-<img src="https://img.shields.io/github/stars/sswarn?style=for-the-badge&logo=github&color=0891b2"/>
+![Profile Views](https://komarev.com/ghpvc/?username=sswarn&style=for-the-badge&color=0891b2)
+![Followers](https://img.shields.io/github/followers/sswarn?style=for-the-badge&logo=github&color=7c3aed)
+![Stars](https://img.shields.io/github/stars/sswarn?style=for-the-badge&logo=github&color=0891b2)
 
-### 🌐 ENGINEERING INTELLIGENCE. BUILDING THE FUTURE.
+### ENGINEERING INTELLIGENCE. BUILDING THE FUTURE.
+
+[About Me](#-about-me) •
+[Technology](#-technology-stack) •
+[AI Ecosystem](#-artificial-intelligence-ecosystem) •
+[Projects](#-featured-projects) •
+[Analytics](#-github-analytics) •
+[Connect](#-connect-with-me)
 
 </div>
 
 ---
 
-<!-- ═══════════ ABOUT ME ═══════════ -->
-
-## 🧬 01 — Developer Identity
+## 🧬 About Me
 
 ```python
 class SwarnSah:
 
     def __init__(self):
         self.name = "Swarn Sah"
-        self.location = "Nepal"
-        self.education = {
-            "university": "Leeds Beckett University",
-            "institution": "The British College",
-            "discipline": "Computing"
-        }
-
+        self.country = "Nepal"
+        self.university = "Leeds Beckett University"
+        self.institution = "The British College"
+        self.discipline = "Computing"
         self.career_goal = "AI and Machine Learning Engineer"
 
-        self.interests = [
+        self.focus = [
             "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
             "Generative AI",
             "Agentic AI",
-            "Large Language Models",
             "Software Engineering",
-            "Cloud Architecture",
+            "Cloud Computing",
             "Intelligent Automation"
         ]
 
-        self.philosophy = "Learn. Build. Innovate. Evolve."
+        self.mindset = "Learn. Build. Innovate. Evolve."
 
     def mission(self):
         return "Transform ideas into intelligent technology."
 
-    def future(self):
-        return "Engineering meaningful solutions for tomorrow."
+    def vision(self):
+        return "Build meaningful solutions for the future."
 
 
 developer = SwarnSah()
@@ -61,251 +62,332 @@ print(developer.mission())
 ```
 
 I am a computing student passionate about artificial intelligence,
-intelligent software systems and cloud-native technologies.
+machine learning, intelligent software systems and cloud-native
+engineering.
 
-My ambition is to combine advanced AI research, software engineering
-and scalable infrastructure to develop technology that addresses
-meaningful real-world challenges.
+My objective is to develop expertise across the AI engineering
+lifecycle, from mathematical foundations and algorithm development
+to scalable deployment, intelligent automation and responsible AI.
+
+- Currently developing academic software engineering projects.
+- Exploring generative AI, LLMs and autonomous AI agents.
+- Interested in AI research and practical innovation.
+- Open to learning and technology collaboration.
+- Working towards a career in AI and Machine Learning Engineering.
 
 ---
 
-<!-- ═══════════ CORE TECHNOLOGY STACK ═══════════ -->
-
-## ⚙️ 02 — Core Technology Stack
-
-<div align="center">
+## ⚙️ Technology Stack
 
 ### 💻 Programming & Software Engineering
 
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,dotnet&theme=dark&perline=8"/>
+<div align="center">
 
-### 🧠 Machine Learning & Data Science
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,dotnet&theme=dark&perline=10" alt="Programming technologies"/>
 
-<img src="https://skillicons.dev/icons?i=sklearn,anaconda&theme=dark"/>
+</div>
 
-<br/>
+### 📊 Data Science & Machine Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=sklearn,anaconda&theme=dark" alt="Machine learning tools"/>
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
 
-### 🌍 Web Development & APIs
+</div>
 
-<img src="https://skillicons.dev/icons?i=react,flask,fastapi,html,css,js&theme=dark"/>
+### 🌐 Web Development & APIs
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flask,html,css,js&theme=dark" alt="Web development"/>
+
+![REST API](https://img.shields.io/badge/REST_API-0891B2?style=for-the-badge)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json)
+
+</div>
 
 ### ☁️ Cloud Computing & DevOps
 
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,git,github,githubactions,linux,bash&theme=dark"/>
+<div align="center">
 
-<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,git,github,githubactions,linux,bash&theme=dark&perline=8" alt="Cloud and DevOps"/>
 
 ![Elastic Beanstalk](https://img.shields.io/badge/AWS_Elastic_Beanstalk-FF9900?style=for-the-badge)
 ![EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge)
 ![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge)
 ![VPC](https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge)
+![SSM](https://img.shields.io/badge/AWS_Systems_Manager-FF9900?style=for-the-badge)
+![CI](https://img.shields.io/badge/CI_AUTOMATION-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 🗄️ Databases
+</div>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark"/>
+### 🛠️ Development & Software Testing
 
-### 🛠️ Engineering Tools
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,postman,git,github&theme=dark"/>
-
-<br/>
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github&theme=dark" alt="Development tools"/>
 
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![SoapUI](https://img.shields.io/badge/SoapUI-6CB33F?style=for-the-badge)
 ![UML](https://img.shields.io/badge/UML-581C87?style=for-the-badge)
+![Security Audit](https://img.shields.io/badge/Security_Auditing-16A34A?style=for-the-badge)
+![Software Testing](https://img.shields.io/badge/Software_Testing-0891B2?style=for-the-badge)
 
 </div>
 
 ---
 
-<!-- ═══════════ ADVANCED AI ECOSYSTEM ═══════════ -->
+## 🤖 Artificial Intelligence Ecosystem
 
-## 🤖 03 — AI Research & Learning Ecosystem
+The following technologies represent my current learning interests,
+research directions and professional development roadmap.
 
-> Technologies and research areas I am actively exploring
-> or planning to develop expertise in.
+### 🧠 Deep Learning & Neural Networks
 
 <div align="center">
 
-### Neural Networks & Deep Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark"/>
-
-<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="Deep learning frameworks"/>
 
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge)
 ![LightGBM](https://img.shields.io/badge/LightGBM-228B22?style=for-the-badge)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge)
 ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![JAX](https://img.shields.io/badge/JAX-581C87?style=for-the-badge)
 
-### Generative AI & Large Language Models
+</div>
+
+### 🪐 Generative AI & Large Language Models
+
+<div align="center">
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge)
 ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge)
+![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=for-the-badge)
 ![Mistral](https://img.shields.io/badge/Mistral_AI-FF7000?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7C3AED?style=for-the-badge)
 
-### Agentic AI & Intelligent Automation
+</div>
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+### 🤖 Agentic AI & Multi-Agent Systems
+
+<div align="center">
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-0891B2?style=for-the-badge)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge)
+![OpenAI Agents](https://img.shields.io/badge/OpenAI_Agents-412991?style=for-the-badge)
+![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-512BD4?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-111827?style=for-the-badge)
+![A2A](https://img.shields.io/badge/Agent_to_Agent-4285F4?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-### RAG & Vector Intelligence
+</div>
 
-![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+### 🔍 RAG & Vector Databases
+
+<div align="center">
+
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-7C3AED?style=for-the-badge)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6366F1?style=for-the-badge)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
 ![Pinecone](https://img.shields.io/badge/Pinecone-111827?style=for-the-badge)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FFB86C?style=for-the-badge)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Weaviate](https://img.shields.io/badge/Weaviate-22C55E?style=for-the-badge)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Semantic_Embeddings-581C87?style=for-the-badge)
 
-### Computer Vision & NLP
+</div>
 
-<img src="https://skillicons.dev/icons?i=opencv&theme=dark"/>
+### 👁️ Computer Vision & Multimodal AI
 
-<br/>
+<div align="center">
 
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black)
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="Computer vision"/>
+
+![YOLO](https://img.shields.io/badge/YOLO-0891B2?style=for-the-badge)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
+![Vision Transformers](https://img.shields.io/badge/Vision_Transformers-7C3AED?style=for-the-badge)
+![CLIP](https://img.shields.io/badge/CLIP-412991?style=for-the-badge)
+![Segment Anything](https://img.shields.io/badge/Segment_Anything-0467DF?style=for-the-badge)
+![Whisper](https://img.shields.io/badge/Whisper-111827?style=for-the-badge)
+
+</div>
+
+### 🗣️ Natural Language Processing
+
+<div align="center">
+
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge)
 ![NLTK](https://img.shields.io/badge/NLTK-22C55E?style=for-the-badge)
+![BERT](https://img.shields.io/badge/BERT-4285F4?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-7C3AED?style=for-the-badge)
 
-### MLOps & LLMOps
+</div>
 
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Weights and Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge)
+### ⚡ LLM Engineering & Model Optimisation
+
+<div align="center">
+
+![LoRA](https://img.shields.io/badge/LoRA-0891B2?style=for-the-badge)
+![QLoRA](https://img.shields.io/badge/QLoRA-7C3AED?style=for-the-badge)
+![PEFT](https://img.shields.io/badge/PEFT-FFD21E?style=for-the-badge)
+![vLLM](https://img.shields.io/badge/vLLM-0891B2?style=for-the-badge)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-111827?style=for-the-badge)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Triton](https://img.shields.io/badge/Triton-76B900?style=for-the-badge)
+
+</div>
+
+### 🚀 MLOps & LLMOps
+
+<div align="center">
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)
+![Weights and Biases](https://img.shields.io/badge/Weights_and_Biases-FFBE00?style=for-the-badge)
 ![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge)
 ![Kubeflow](https://img.shields.io/badge/Kubeflow-326CE5?style=for-the-badge)
 ![LangSmith](https://img.shields.io/badge/LangSmith-581C87?style=for-the-badge)
-![vLLM](https://img.shields.io/badge/vLLM-0891B2?style=for-the-badge)
+![BentoML](https://img.shields.io/badge/BentoML-111827?style=for-the-badge)
+![Ray](https://img.shields.io/badge/Ray-028CF0?style=for-the-badge)
 
-### Advanced Cloud & Distributed Systems
+</div>
 
-<img src="https://skillicons.dev/icons?i=azure,gcp,kubernetes,jenkins,nginx,grafana,prometheus&theme=dark"/>
+### 🔬 Explainable & Responsible AI
 
-### Data Engineering & Big Data
+<div align="center">
 
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-
-### Modern Full-Stack Technologies
-
-<img src="https://skillicons.dev/icons?i=ts,nextjs,nodejs,express,tailwind,redux,mongodb,redis,graphql,prisma&theme=dark&perline=10"/>
-
-### Cybersecurity & Secure Engineering
-
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![OAuth](https://img.shields.io/badge/OAuth_2.0-0891B2?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Bandit](https://img.shields.io/badge/Bandit-FFCA28?style=for-the-badge)
-![Pip Audit](https://img.shields.io/badge/Dependency_Auditing-3776AB?style=for-the-badge)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-DB2777?style=for-the-badge)
+![LIME](https://img.shields.io/badge/LIME-22C55E?style=for-the-badge)
+![AI Safety](https://img.shields.io/badge/AI_Safety-16A34A?style=for-the-badge)
+![AI Ethics](https://img.shields.io/badge/Responsible_AI-7C3AED?style=for-the-badge)
+![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-0891B2?style=for-the-badge)
 
 </div>
 
 ---
 
-<!-- ═══════════ AI SPECIALISATIONS ═══════════ -->
+## 🌐 Advanced Technology Learning Roadmap
 
-## 🧠 04 — Artificial Intelligence Specialisations
+### Modern Full-Stack Engineering
 
-| Domain | Areas of Interest |
-|:---|:---|
-| Machine Learning | Regression, classification, clustering, ensemble learning |
-| Deep Learning | ANN, CNN, RNN, LSTM, Transformers |
-| Generative AI | LLMs, diffusion models, multimodal generation |
-| Agentic AI | Autonomous agents, multi-agent systems, tool integration |
-| NLP | Sentiment analysis, semantic search, text classification |
-| Computer Vision | Object detection, segmentation, image recognition |
-| RAG | Embeddings, vector retrieval, knowledge-grounded generation |
-| LLM Engineering | Fine-tuning, LoRA, QLoRA, evaluation, inference |
-| Reinforcement Learning | Decision-making and intelligent control |
-| Explainable AI | SHAP, LIME, model interpretability |
-| Responsible AI | Fairness, privacy, robustness and governance |
-| Edge AI | Quantisation, optimisation and on-device inference |
-| MLOps | Experiment tracking, model deployment and monitoring |
-| AI Security | Prompt injection defence and secure AI pipelines |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,fastapi,tailwind,redux,graphql,prisma&theme=dark&perline=10" alt="Full-stack roadmap"/>
+
+</div>
+
+### Multi-Cloud & Distributed Infrastructure
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,kubernetes,docker,terraform,jenkins,nginx,grafana,prometheus&theme=dark&perline=10" alt="Multi-cloud roadmap"/>
+
+</div>
+
+### Databases & Data Engineering
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" alt="Database roadmap"/>
+
+![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge)
+
+</div>
+
+### Cybersecurity & Secure Software Engineering
+
+<div align="center">
+
+![OWASP](https://img.shields.io/badge/OWASP-111827?style=for-the-badge)
+![OAuth](https://img.shields.io/badge/OAuth_2.0-0891B2?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge)
+![Zero Trust](https://img.shields.io/badge/Zero_Trust-7C3AED?style=for-the-badge)
+![Bandit](https://img.shields.io/badge/Bandit-FFCA28?style=for-the-badge)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge)
+![AI Security](https://img.shields.io/badge/AI_Security-16A34A?style=for-the-badge)
+
+</div>
 
 ---
 
-<!-- ═══════════ PROJECT SHOWCASE ═══════════ -->
-
-## 🚀 05 — Featured Engineering Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🛒 SmartCommerce AI</h3>
+<h2>🛒 SmartCommerce AI</h2>
 
-<img src="https://img.shields.io/badge/AI_POWERED-E_COMMERCE-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-E_COMMERCE-7C3AED?style=for-the-badge"/>
 
-An intelligent multi-vendor e-commerce platform.
+An intelligent multi-vendor e-commerce platform designed to integrate artificial intelligence and predictive analytics.
 
-<ul>
-<li>Hybrid recommendation engine</li>
-<li>Semantic product search</li>
-<li>Review sentiment analysis</li>
-<li>Demand forecasting</li>
-<li>Predictive inventory alerts</li>
-<li>Multi-vendor management</li>
-</ul>
+### Planned capabilities
 
-<b>Planned Stack</b>
-
-<br/><br/>
+- Hybrid recommendation systems
+- AI-powered semantic search
+- Customer sentiment analysis
+- Demand forecasting
+- Predictive inventory analytics
+- Multi-vendor management
 
 <img src="https://skillicons.dev/icons?i=python,react,fastapi,postgres,sklearn,docker&theme=dark&perline=6"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-0891B2?style=for-the-badge"/>
+![Status](https://img.shields.io/badge/STATUS-DEVELOPMENT_ROADMAP-0891B2?style=for-the-badge)
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3>☁️ CloudHealth AWS</h3>
+<h2>☁️ CloudHealth AWS</h2>
 
-<img src="https://img.shields.io/badge/CLOUD_NATIVE-HEALTH_TECH-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLOUD_NATIVE-AWS-0891B2?style=for-the-badge"/>
 
-A multi-release cloud-based health assessment application.
+A multi-release educational cloud application demonstrating automated infrastructure, REST API development and cloud service management.
 
-<ul>
-<li>AWS Elastic Beanstalk and EC2</li>
-<li>Terraform infrastructure automation</li>
-<li>Docker and REST APIs</li>
-<li>105 original Python tests</li>
-<li>97% final V3 code coverage</li>
-<li>GitHub Actions CI automation</li>
-<li>Security assessment and monitoring</li>
-</ul>
+### Achievements
+
+- Three application releases
+- Custom AWS VPC architecture
+- Elastic Beanstalk and EC2
+- Docker containerisation
+- Terraform infrastructure provisioning
+- Automated tests and security auditing
+- CloudWatch monitoring
+- GitHub Actions automation
 
 <img src="https://skillicons.dev/icons?i=python,flask,aws,docker,terraform,githubactions&theme=dark&perline=6"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge"/>
+![Status](https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge)
 
 </td>
 </tr>
@@ -313,18 +395,16 @@ A multi-release cloud-based health assessment application.
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌌 3D Star Chart</h3>
+<h2>🌌 3D Star Chart</h2>
 
-<img src="https://img.shields.io/badge/3D_VISUALISATION-ASTRONOMY-581C87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/3D_ENGINEERING-ASTRONOMY-581C87?style=for-the-badge"/>
 
-Interactive astronomical data visualisation and spatial navigation.
+Academic software engineering project exploring three-dimensional astronomical visualisation.
 
-<ul>
-<li>Three-dimensional stellar rendering</li>
-<li>Astronomical data processing</li>
-<li>Interactive navigation</li>
-<li>Object-oriented software architecture</li>
-</ul>
+- Stellar data processing
+- 3D spatial visualisation
+- Object-oriented programming
+- Interactive navigation concepts
 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git&theme=dark"/>
 
@@ -332,19 +412,17 @@ Interactive astronomical data visualisation and spatial navigation.
 
 <td width="50%" valign="top">
 
-<h3>🧪 AI Research Lab</h3>
+<h2>🧪 AI Research Lab</h2>
 
-<img src="https://img.shields.io/badge/RESEARCH-EXPERIMENTATION-DB2777?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI-LEARNING_AND_RESEARCH-DB2777?style=for-the-badge"/>
 
-Personal learning and experimentation in intelligent systems.
+Personal research and professional development direction.
 
-<ul>
-<li>Machine learning algorithms</li>
-<li>Neural network architectures</li>
-<li>Generative AI applications</li>
-<li>Intelligent automation</li>
-<li>AI model evaluation</li>
-</ul>
+- Machine learning algorithms
+- Neural network experimentation
+- Generative AI applications
+- AI agents and intelligent automation
+- Responsible AI engineering
 
 <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow,anaconda&theme=dark"/>
 
@@ -354,130 +432,182 @@ Personal learning and experimentation in intelligent systems.
 
 ---
 
-<!-- ═══════════ ENGINEERING ROADMAP ═══════════ -->
+## 🏆 Engineering Achievements
 
-## 🛸 06 — Engineering Roadmap
+<div align="center">
+
+### CloudHealth AWS — Verified Project Milestones
+
+<table>
+<tr>
+<td align="center">
+<h1>3</h1>
+Application releases
+</td>
+<td align="center">
+<h1>105</h1>
+Original Python tests passed
+</td>
+<td align="center">
+<h1>97%</h1>
+V3 test coverage
+</td>
+</tr>
+<tr>
+<td align="center">
+<h1>57</h1>
+Post-patch V3 tests passed
+</td>
+<td align="center">
+<h1>5</h1>
+Terraform mock tests
+</td>
+<td align="center">
+<h1>7/7</h1>
+Initial CI jobs passed
+</td>
+</tr>
+</table>
+
+![Cloud Deployment](https://img.shields.io/badge/CLOUD_DEPLOYMENT-COMPLETED-16A34A?style=for-the-badge)
+![Automation](https://img.shields.io/badge/CI_AUTOMATION-IMPLEMENTED-0891B2?style=for-the-badge)
+![Security Patch](https://img.shields.io/badge/V3_SECURITY_PATCH-COMPLETED-7C3AED?style=for-the-badge)
+
+[View official GitHub achievements](https://github.com/sswarn?tab=achievements)
+
+</div>
+
+---
+
+## 🧠 AI Engineering Roadmap
 
 ```mermaid
-graph TD
-    A[Software Engineering] --> B[Artificial Intelligence]
-    A --> C[Cloud Engineering]
-    B --> D[Machine Learning]
-    D --> E[Deep Learning]
-    E --> F[Generative AI]
-    F --> G[LLM Engineering]
-    G --> H[Agentic AI]
-    C --> I[DevOps]
-    I --> J[MLOps]
-    J --> K[LLMOps]
-    H --> L[Intelligent Production Systems]
-    K --> L
+flowchart TD
+    A[Mathematics and Programming] --> B[Software Engineering]
+    B --> C[Machine Learning]
+    B --> D[Cloud Engineering]
 
-    style A fill:#172554,color:#ffffff,stroke:#22d3ee
-    style B fill:#581c87,color:#ffffff,stroke:#a855f7
-    style C fill:#172554,color:#ffffff,stroke:#22d3ee
-    style L fill:#0e7490,color:#ffffff,stroke:#67e8f9
+    C --> E[Deep Learning]
+    E --> F[Computer Vision and NLP]
+    E --> G[Generative AI]
+    G --> H[LLM Engineering]
+    H --> I[RAG and Knowledge Systems]
+    H --> J[Agentic AI]
+
+    D --> K[DevOps]
+    K --> L[MLOps and LLMOps]
+
+    F --> M[Multimodal Intelligence]
+    I --> N[Production AI Systems]
+    J --> N
+    L --> N
+    M --> N
+
+    N --> O[Responsible and Secure AI]
+
+    classDef foundation fill:#172554,stroke:#22d3ee,color:#fff;
+    classDef ai fill:#581c87,stroke:#a855f7,color:#fff;
+    classDef final fill:#0e7490,stroke:#67e8f9,color:#fff;
+
+    class A,B,D,K,L foundation;
+    class C,E,F,G,H,I,J,M ai;
+    class N,O final;
 ```
 
 ---
 
-<!-- ═══════════ STATISTICS ═══════════ -->
-
-## 📊 07 — GitHub Analytics Dashboard
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sswarn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A855F7&text_color=E2E8F0"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sswarn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sswarn&theme=tokyonight" alt="GitHub profile overview"/>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=sswarn&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A855F7&currStreakLabel=22D3EE"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sswarn&theme=tokyonight" alt="GitHub statistics"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sswarn&theme=tokyonight" alt="Repositories by programming language"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sswarn&bg_color=0d1117&color=22d3ee&line=a855f7&point=ffffff&area=true&hide_border=true"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sswarn&theme=tokyonight" alt="Most committed languages"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sswarn&theme=tokyonight&utcOffset=5.75" alt="Productive time"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=sswarn&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A855F7" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sswarn&bg_color=0d1117&color=22d3ee&line=a855f7&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity"/>
+
+[View repositories](https://github.com/sswarn?tab=repositories) ·
+[View GitHub activity](https://github.com/sswarn)
 
 </div>
 
 ---
 
-<!-- ═══════════ 3D CONTRIBUTIONS ═══════════ -->
-
-## 🌌 08 — 3D Contribution Universe
+## 🌌 3D Contribution Universe
 
 <div align="center">
 
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution visualisation"/>
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Swarn Sah's 3D GitHub contribution graph"/>
 
 </div>
 
 ---
 
-<!-- ═══════════ CONTRIBUTION SNAKE ═══════════ -->
-
-## 🐍 09 — Animated Contribution Matrix
+## 🐍 Animated Contribution Matrix
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
 ---
 
-<!-- ═══════════ PROFILE TROPHIES ═══════════ -->
-
-## 🏆 10 — GitHub Achievements
+## 🎓 Education
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=sswarn&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6"/>
+### Leeds Beckett University
+
+**The British College, Nepal**
+
+Computing • Artificial Intelligence • Software Engineering
 
 </div>
 
 ---
 
-<!-- ═══════════ EDUCATION ═══════════ -->
+## 🔮 Professional Vision
 
-## 🎓 11 — Academic Background
+My ambition is to become an AI and Machine Learning Engineer
+capable of designing intelligent systems that combine
+research, algorithms, software engineering and scalable
+cloud infrastructure.
 
-| Category | Details |
-|:---|:---|
-| University | Leeds Beckett University |
-| Institution | The British College |
-| Discipline | Computing |
-| Location | Nepal |
-| Professional Direction | Artificial Intelligence and Software Engineering |
+My long-term interests include:
 
----
-
-<!-- ═══════════ CAREER VISION ═══════════ -->
-
-## 🔮 12 — Future Vision
-
-My long-term objective is to develop expertise across the complete
-artificial intelligence engineering lifecycle, from mathematical
-foundations and model development to production deployment,
-distributed infrastructure and responsible AI governance.
-
-- Develop intelligent and autonomous software systems.
-- Build scalable, production-ready AI applications.
-- Contribute to open-source technology and AI research.
-- Explore multimodal AI and intelligent automation.
-- Engineer secure, reliable and responsible AI solutions.
-- Transform innovative ideas into practical technology.
+- Production-ready artificial intelligence applications.
+- Generative AI and large language model engineering.
+- Agentic and multi-agent AI systems.
+- Multimodal intelligence and computer vision.
+- Intelligent robotics and autonomous systems.
+- Distributed AI and edge computing.
+- Responsible AI, security and model evaluation.
+- Open-source collaboration and technology innovation.
 
 ---
 
-<!-- ═══════════ SOCIAL LINKS ═══════════ -->
-
-## 🌍 13 — Connect & Collaborate
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -487,28 +617,22 @@ distributed infrastructure and responsible AI governance.
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OPEN_TO-COLLABORATION-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS_LEARNING-16A34A?style=for-the-badge"/>
-
-<br/><br/>
-
-### Interested in building intelligent technology together?
+![Collaboration](https://img.shields.io/badge/OPEN_TO-COLLABORATION-0891B2?style=for-the-badge)
+![AI](https://img.shields.io/badge/FOCUS-AI_ENGINEERING-7C3AED?style=for-the-badge)
+![Learning](https://img.shields.io/badge/MINDSET-CONTINUOUS_LEARNING-16A34A?style=for-the-badge)
 
 </div>
 
 ---
 
-<!-- ═══════════ FOOTER ═══════════ -->
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=LEARN+%E2%80%A2+BUILD+%E2%80%A2+INNOVATE+%E2%80%A2+EVOLVE;The+Future+Belongs+to+Those+Who+Build+It"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=LEARN.+BUILD.+INNOVATE.+EVOLVE.;The+Future+Belongs+to+Those+Who+Build+It." alt="Personal philosophy"/>
 
-<br/>
+### Designed with curiosity. Driven by intelligence. Built with purpose.
 
-**Designed with curiosity. Driven by intelligence. Built with purpose.**
+**SWARN SAH**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:172554,65:581c87,100:06b6d4&height=150&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:581c87,80:0891b2,100:22d3ee&height=150&section=footer"/>
 
 </div>
