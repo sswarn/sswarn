@@ -636,3 +636,38 @@ My long-term interests include:
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:172554,55:581c87,80:0891b2,100:22d3ee&height=150&section=footer"/>
 
 </div>
+
+
+## AI and Technology — 3D Gallery
+
+Original isometric illustrations of my learning interests and engineering projects.
+
+<table>
+<tr>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/neural-core.svg" alt="Neural intelligence"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/llm.svg" alt="Large language models"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/agentic-ai.svg" alt="Agentic AI"/></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/rag.svg" alt="Retrieval-augmented generation"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/computer-vision.svg" alt="Computer vision"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/nlp.svg" alt="Natural language processing"/></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/data-engineering.svg" alt="Data engineering"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/cloud.svg" alt="Cloud architecture"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/devops.svg" alt="DevOps automation"/></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/cybersecurity.svg" alt="Secure engineering"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/mlops.svg" alt="MLOps &amp; LLMOps"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/database.svg" alt="Vector databases"/></td>
+</tr>
+<tr>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/robotics.svg" alt="Intelligent robotics"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/edge-ai.svg" alt="Edge AI"/></td>
+<td width="33%" align="center"><img width="100%" src="./assets/3d/software.svg" alt="Software engineering"/></td>
+</tr>
+</table>
+
+These illustrations represent fields of interest, not professional certifications.
