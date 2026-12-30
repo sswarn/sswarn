@@ -289,22 +289,37 @@ The Profile Intelligence workflow uses its built-in GitHub token to generate SVG
 
 Focus: software development, cloud computing, AI and mathematical foundations.
 
-## Connect with me
+
+## Connect with Me
 
 <div align="center">
 
-[![LinkedIn](./assets/science/social/linkedin.svg)](https://www.linkedin.com/in/swarn-sah-1219ba2ab)
-[![GitHub](./assets/science/social/github.svg)](https://github.com/sswarn)
-[![Email](./assets/science/social/email.svg)](mailto:swarnsah1250@gmail.com)
-[![YouTube](./assets/science/social/youtube.svg)](https://youtube.com/@swarnsah?si=KWZbrHz4Y3xo-7Z9)
-[![Facebook](./assets/science/social/facebook.svg)](https://www.facebook.com/swarn900)
-[![Instagram](./assets/science/social/instagram.svg)](https://www.instagram.com/swarn_sah/)
-[![TikTok](./assets/science/social/tiktok.svg)](https://www.tiktok.com/@swarn_sah07)
-[![X / Twitter](./assets/science/social/x.svg)](https://x.com/swarn_sah7)
+<img src="./assets/science/social/digital-universe.svg" width="100%" alt="Swarn Sah — Animated Digital Identity Universe"/>
 
-**Open to learning, collaboration and intelligent software projects.**
+### Professional Network
+
+[![GitHub](https://img.shields.io/badge/GitHub-080E1B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sswarn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-080E1B?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/swarn-sah-1219ba2ab)
+[![Email](https://img.shields.io/badge/Email-080E1B?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:swarnsah1250@gmail.com)
+
+### Social & Creative Network
+
+[![YouTube](https://img.shields.io/badge/YouTube-080E1B?style=for-the-badge&logo=youtube&logoColor=FF5263)](https://youtube.com/@swarnsah)
+[![Instagram](https://img.shields.io/badge/Instagram-080E1B?style=for-the-badge&logo=instagram&logoColor=F472B6)](https://www.instagram.com/swarn_sah/)
+[![Facebook](https://img.shields.io/badge/Facebook-080E1B?style=for-the-badge&logo=facebook&logoColor=60A5FA)](https://www.facebook.com/swarn900)
+[![TikTok](https://img.shields.io/badge/TikTok-080E1B?style=for-the-badge&logo=tiktok&logoColor=22D3EE)](https://www.tiktok.com/@swarn_sah07)
+[![X](https://img.shields.io/badge/X-080E1B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/swarn_sah7)
+
+---
+
+**CONNECT · COLLABORATE · INNOVATE**
+
+Exploring intelligence through mathematics, engineering and technology.
+
+*Where Mathematics Meets Intelligence and Engineering Meets Innovation.*
 
 </div>
+
 
 <details>
 <summary>OMNIVERSE visual archive — previous profile artwork</summary>
