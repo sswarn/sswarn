@@ -1,14 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:312e81,100:0891b2&height=220&section=header&text=SWARN%20SAH&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20%2F%20SOFTWARE%20%2F%20CLOUD&descAlignY=62&descSize=17" alt="Swarn Sah — AI, software and cloud"/>
+<img width="100%" src="./assets/cyberpunk/hero.svg" alt="Swarn Sah — Cyberpunk AI Universe"/>
 
 # Swarn Sah
 
 **Computing student · Aspiring AI and Machine Learning Engineer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+%26+Agentic+Systems;Software+Engineering+%26+Cloud;Learn.+Build.+Innovate.+Evolve." alt="AI and engineering interests"/>
+<img width="100%" src="./assets/cyberpunk/identity.svg" alt="Developer profile: AI, machine learning, generative AI, agents and cloud-native engineering"/>
 
-[About](#about-me) · [Technology](#technology) · [Projects](#featured-projects) · [3D Technology Gallery](#3d-technology-gallery) · [Profile Intelligence](#profile-intelligence)
+[About](#about-me) · [Projects](#featured-projects) · [Technology](#technology) · [3D Gallery](#3d-technology-gallery) · [Analytics](#github-analytics-dashboard) · [Universe](#3d-contribution-universe) · [Matrix](#animated-contribution-matrix) · [Achievements](#github-achievements)
 
 </div>
 
@@ -51,19 +51,22 @@ The following tools and topics are learning interests and planned areas of profe
 
 ## Featured projects
 
-| Project | Scope | Status |
-|---|---|---|
-| **CloudHealth AWS** | Containerised educational health calculator; REST API, Terraform, custom VPC, EC2, Elastic Beanstalk, monitoring and CI | Completed coursework implementation |
-| **SmartCommerce AI** | Intelligent multi-vendor commerce concept with hybrid recommendation, semantic search, sentiment analysis and demand forecasting | Planned / developing |
-| **3D Star Chart** | Astronomical software engineering and interactive 3D visualisation | Academic project |
+<img width="100%" src="./assets/cyberpunk/cloudhealth.svg" alt="CloudHealth AWS — completed coursework: REST API, Docker, Terraform, EC2 and Elastic Beanstalk"/>
 
-### CloudHealth — verified engineering milestones
+<details>
+<summary>CloudHealth engineering details</summary>
 
-| Releases | Original Python tests | V3 post-patch tests | V3 coverage | Terraform mock tests | Initial CI jobs |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 3 | 105 | 57 | 97% | 5 | 7/7 |
+- Three application releases with preserved historical V1 and V2 bundles.
+- Custom VPC, two public subnets, Terraform provisioning, PaaS/IaaS comparison and CloudWatch monitoring.
+- V3 dependency security patch, 57 passing tests, 97% reported coverage and five passing Terraform mocked tests.
+- Historical cloud deployment evidence and subsequent lab permission limitations were documented. Cloud resources were cleaned up after the experiment.
 
-The CloudHealth repository is private coursework. No private evidence, credentials or student identifiers are published here.
+[CloudHealth AWS repository](https://github.com/sswarn/CloudHealth-AWS) (access depends on repository visibility).
+</details>
+
+<img width="100%" src="./assets/cyberpunk/smartcommerce.svg" alt="SmartCommerce AI — planned or developing intelligent multi-vendor e-commerce project"/>
+
+<img width="100%" src="./assets/cyberpunk/star-chart.svg" alt="3D Star Chart — academic astronomical visualisation project"/>
 
 ## 3D Technology Gallery
 
@@ -97,47 +100,58 @@ Original isometric illustrations of technical interests; not professional certif
 </tr>
 </table>
 
-## Profile Intelligence
+## GitHub Analytics Dashboard
 
-Dynamic graphics generated from GitHub's visible contribution calendar, public repositories and sampled recent public events. They refresh daily via the Profile Intelligence workflow. Dates and availability depend on the API and workflow permissions.
-
-### 3D Contribution Universe
-
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Existing 3D contribution universe"/>
-
-### Animated Contribution Matrix
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg" alt="Existing animated contribution snake"/>
-</picture>
-
-### Contribution worlds
-
-<img width="100%" src="./assets/live/city.svg" alt="3D contribution city"/>
-
-<img width="100%" src="./assets/live/calendar.svg" alt="3D contribution calendar"/>
-
-<img width="100%" src="./assets/live/orb.svg" alt="Animated contribution orbit"/>
-
-<img width="100%" src="./assets/live/galaxy.svg" alt="Contribution galaxy"/>
-
-### Live developer analytics
+Automatically generated from visible GitHub contributions, public repository metadata and sampled public events. The dashboard refreshes daily after its first successful workflow run.
 
 <img width="100%" src="./assets/live/metrics.svg" alt="GitHub metrics dashboard"/>
 
 <img width="100%" src="./assets/live/timeline.svg" alt="Developer activity timeline"/>
 
 <table>
-<tr><td width="50%"><img src="./assets/live/streak.svg" alt="Contribution streak dashboard"/></td><td width="50%"><img src="./assets/live/repositories.svg" alt="Public repository analytics"/></td></tr>
-<tr><td width="50%"><img src="./assets/live/radar.svg" alt="Public repository primary language radar"/></td><td width="50%"><img src="./assets/live/clock.svg" alt="Recent public event hours in UTC"/></td></tr>
-<tr><td width="50%"><img src="./assets/live/milestones.svg" alt="Observed GitHub milestones"/></td><td width="50%"><img src="./assets/live/opensource.svg" alt="Visible contribution types"/></td></tr>
+<tr><td width="50%"><img width="100%" src="./assets/live/streak.svg" alt="Contribution streak dashboard"/></td><td width="50%"><img width="100%" src="./assets/live/repositories.svg" alt="Public repository analytics"/></td></tr>
+<tr><td width="50%"><img width="100%" src="./assets/live/radar.svg" alt="Public repository primary language radar"/></td><td width="50%"><img width="100%" src="./assets/live/clock.svg" alt="Recent public event hours in UTC"/></td></tr>
 </table>
 
 <img width="100%" src="./assets/live/terminal.svg" alt="Animated developer terminal"/>
 
-[Official GitHub profile and achievements](https://github.com/sswarn)
+## 3D Contribution Universe
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D contribution universe"/>
+
+<img width="100%" src="./assets/live/city.svg" alt="Isometric contribution city"/>
+
+<img width="100%" src="./assets/live/calendar.svg" alt="Isometric contribution calendar"/>
+
+<img width="100%" src="./assets/live/galaxy.svg" alt="Contribution galaxy"/>
+
+## Animated Contribution Matrix
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/sswarn/sswarn/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
+</picture>
+
+<img width="100%" src="./assets/live/orb.svg" alt="Animated contribution light-orb matrix"/>
+
+## GitHub Achievements
+
+<img width="100%" src="./assets/cyberpunk/achievements.svg" alt="Recorded CloudHealth coursework milestones"/>
+
+<img width="100%" src="./assets/live/milestones.svg" alt="Observed GitHub profile milestones"/>
+
+<img width="100%" src="./assets/live/opensource.svg" alt="Visible contribution types"/>
+
+[View official GitHub achievement badges on my profile](https://github.com/sswarn)
+
+The coursework milestones and generated activity cards are distinct from official GitHub achievements; no award badges or rank are fabricated.
+
+<details>
+<summary>How the live visuals work</summary>
+
+The Profile Intelligence workflow uses its built-in GitHub token to generate SVG assets from GitHub data. Calendar totals follow the token's visibility. Primary-language counts are repository counts, not lines of code. The event clock is a limited public sample, not hours spent coding. The existing 3D graph and snake use their own workflows. These are 3D-style SVG visualisations and animations, not interactive WebGL scenes.
+</details>
 
 ## Connect
 
@@ -147,6 +161,6 @@ Dynamic graphics generated from GitHub's visible contribution calendar, public r
 
 [GitHub — sswarn](https://github.com/sswarn)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:312e81,100:0891b2&height=130&section=footer" alt=""/>
+<img width="100%" src="./assets/cyberpunk/footer.svg" alt=""/>
 
 </div>

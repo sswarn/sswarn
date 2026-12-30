@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
 <title id="title">Natural language processing</title><desc id="desc">Language &amp; semantic representation. Original isometric artwork.</desc>
 <defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07101e"/><stop offset="1" stop-color="#10182e"/></linearGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050912"/><stop offset="1" stop-color="#19102e"/></linearGradient>
 <radialGradient id="halo"><stop stop-color="#818cf8" stop-opacity=".18"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
 </defs>
-<rect x="1" y="1" width="598" height="398" rx="22" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+<rect x="1" y="1" width="598" height="398" rx="22" fill="url(#bg)" stroke="#43517a" stroke-width="2"/>
 <ellipse cx="300" cy="198" rx="248" ry="156" fill="url(#halo)"/>
-<path d="M24 80H576M24 345H576" stroke="#26354c"/>
+<path d="M24 80H576M24 345H576" stroke="#40325a"/>
 <rect x="24" y="25" width="5" height="39" rx="2" fill="#818cf8"/>
 <text x="42" y="44" fill="#f0f5ff" font-size="22" font-weight="700" font-family="Arial,sans-serif">Natural language processing</text>
 <text x="42" y="65" fill="#9aacc4" font-size="13" font-family="Arial,sans-serif">Language &amp; semantic representation</text>
