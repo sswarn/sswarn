@@ -135,7 +135,7 @@ Automatically generated from visible GitHub contributions, public repository met
 
 <img width="100%" src="./assets/live/orb.svg" alt="Animated contribution light-orb matrix"/>
 
-## GitHub Achievements
+## Earned Achievements
 
 <img width="100%" src="./assets/cyberpunk/achievements.svg" alt="Recorded CloudHealth coursework milestones"/>
 
