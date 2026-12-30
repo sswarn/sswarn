@@ -30,5 +30,72 @@ orbit(){let lane=1,angle=0,elapsed=0,alive=true,last=null,raf;const obstacles=[{
 paddle(){const {canvas,ctx}=arena();let x=250,y=145,vx=110,vy=135,pad=250,score=0,last=null,alive=true,raf;function move(d){pad=Math.min(445,Math.max(55,pad+d));}btn('← Left',()=>move(-40));btn('Right →',()=>move(40));function key(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-25:25);}}function pointer(e){const r=canvas.getBoundingClientRect();pad=Math.min(445,Math.max(55,(e.clientX-r.left)*500/r.width));}canvas.addEventListener('pointermove',pointer);document.addEventListener('keydown',key);function frame(t){const dt=last===null?0:Math.min((t-last)/1000,.04);last=t;if(alive){x+=vx*dt;y+=vy*dt;if(x<9||x>491){vx*=-1;x=Math.max(9,Math.min(491,x));}if(y<9){y=9;vy=Math.abs(vy);}if(vy>0&&y>=267&&y<=284&&Math.abs(x-pad)<57){y=267;vy=-Math.min(310,vy+11);vx+=(x-pad)*.8;score++;}if(y>310)alive=false;}ctx.clearRect(0,0,500,300);ctx.fillStyle='#818cf8';ctx.fillRect(pad-50,275,100,10);ctx.fillStyle='#22d3ee';ctx.beginPath();ctx.arc(x,y,8,0,7);ctx.fill();say(alive?'Rallies: '+score:'Ball missed · Final rallies: '+score);if(alive)raf=requestAnimationFrame(frame);}raf=requestAnimationFrame(frame);dispose=()=>{cancelAnimationFrame(raf);document.removeEventListener('keydown',key);};}
 };
 function arena(){const wrap=document.createElement('div');wrap.className='arena';const canvas=document.createElement('canvas');canvas.width=500;canvas.height=300;canvas.setAttribute('aria-label','Live game field');wrap.append(canvas);board.replaceChildren(wrap);return {canvas,ctx:canvas.getContext('2d')};}
+
+Object.assign(data,{
+chess:['Chess intelligence','Select a white piece and a destination. Play against a material-based computer opponent.','Legal moves include check, castling, en passant and promotion when the chess engine is available.'],
+trail:['Light trail','Steer without hitting walls or trails.','Discrete collision detection and greedy opponent navigation.'],
+twist:['Twisty polyhedron','Scramble and rotate cube faces to restore their colours.','Face turns permute stickers in three-dimensional coordinates.'],
+blocks:['Shape packing','Move and rotate falling blocks to clear rows.','Grid collision detection and line elimination.'],
+sudoku:['Sudoku','Fill the empty cells with digits 1–9.','Row, column and box constraints determine valid solutions.'],
+racing:['Vector racer','Steer and accelerate to complete three laps.','Velocity integration and radial track constraints.'],
+agent:['Agent labyrinth','Collect all dots while avoiding the pursuing agent.','Breadth-first search guides the opponent through the maze.']
+});
+Object.assign(implement,{
+chess(){
+ if(typeof Chess==='undefined'){say('Chess engine unavailable. Connect to the internet and reload.');return;}
+ const game=new Chess();let selected=null,timer;
+ function draw(){const g=grid(8,'chessboard');const symbols={p:'♟',r:'♜',n:'♞',b:'♝',q:'♛',k:'♚',P:'♙',R:'♖',N:'♘',B:'♗',Q:'♕',K:'♔'};
+ game.board().forEach((row,y)=>row.forEach((piece,x)=>{const sq='abcdefgh'[x]+(8-y);const e=cell(g,piece?symbols[piece.color==='w'?piece.type.toUpperCase():piece.type]:'',()=>{if(game.turn()!=='w'||game.game_over())return;if(piece?.color==='w'){selected=sq;draw();return;}if(!selected)return;const m=game.move({from:selected,to:sq,promotion:'q'});if(m){selected=null;draw();if(!game.game_over())timer=setTimeout(ai,250);}},sq,(x+y)%2?'dark-square':'light-square');if(selected===sq)e.classList.add('choice');}));
+ say(game.game_over()?game.in_checkmate()?(game.turn()==='w'?'Computer wins':'You win'):'Draw':game.turn()==='w'?'White to move'+(game.in_check()?' · Check':''):'Computer thinking');}
+ function ai(){const values={p:1,n:3,b:3,r:5,q:9,k:0};let best=-Infinity,chosen;for(const m of game.moves({verbose:true})){game.move(m);let s=game.in_checkmate()?100:game.board().flat().reduce((a,p)=>a+(p?(p.color==='b'?1:-1)*values[p.type]:0),0);game.undo();s+=Math.random()*.05;if(s>best){best=s;chosen=m;}}if(chosen)game.move(chosen);draw();}
+ dispose=()=>clearTimeout(timer);draw();
+},
+trail(){
+ const n=20;let p=210,q=109,d=1,qd=-1,used=new Set([p,q]),over=false,timer;
+ const valid=(a,b)=>b>=0&&b<n*n&&L.adjacent(a,b,n)&&!used.has(b);
+ function draw(){const g=grid(n,'life');for(let i=0;i<n*n;i++)cell(g,'',()=>{},'Cell '+i,i===p?'player':i===q?'goal':used.has(i)?'alive':'');}
+ function step(){if(over)return;const a=p+d;const opts=[qd,1,-1,n,-n].filter(k=>valid(q,q+k));const b=opts.length?q+opts[0]:-1;if(!valid(p,a)||a===b||b<0){over=true;clearInterval(timer);say(!valid(p,a)||a===b?'Collision — game over':'Opponent crashed — you win');return;}qd=b-q;p=a;q=b;used.add(p);used.add(q);say('Trail length: '+used.size);draw();}
+ function turn(k){if(k!==-d)d=k;}for(const [s,k] of [['↑',-n],['↓',n],['←',-1],['→',1]])btn(s,()=>turn(k));const key=e=>{const k={ArrowUp:-n,ArrowDown:n,ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();turn(k);}};document.addEventListener('keydown',key);btn('Start',()=>{if(!timer&&!over)timer=setInterval(step,220);});dispose=()=>{clearInterval(timer);document.removeEventListener('keydown',key);};say('Press Start');draw();
+},
+twist(){
+ const colors=['#f8fafc','#fbbf24','#ef4444','#fb923c','#22c55e','#3b82f6'];
+ const normals=[[0,1,0],[0,-1,0],[1,0,0],[-1,0,0],[0,0,1],[0,0,-1]];
+ let stickers=[];normals.forEach((v,f)=>{const axis=v.findIndex(Boolean);for(let a=-1;a<=1;a+=2)for(let b=-1;b<=1;b+=2){let pos=[a,b,0];pos[axis]=v[axis];const others=[0,1,2].filter(i=>i!==axis);pos[others[0]]=a;pos[others[1]]=b;stickers.push({p:pos,n:[...v],c:f});}});let moves=0;
+ function rot(v,axis,dir){const w=[...v],a=(axis+1)%3,b=(axis+2)%3;w[a]=-dir*v[b];w[b]=dir*v[a];return w;}
+ function turn(f,dir=1){const v=normals[f],axis=v.findIndex(Boolean);for(const s of stickers)if(s.p[axis]===v[axis]){s.p=rot(s.p,axis,dir*v[axis]);s.n=rot(s.n,axis,dir*v[axis]);}moves++;draw();}
+ function draw(){const wrap=document.createElement('div');wrap.className='cube-net';board.replaceChildren(wrap);normals.forEach((v,f)=>{const face=document.createElement('div');face.className='cube-face';const axes=[0,1,2].filter(i=>!v[i]);stickers.filter(s=>s.n.every((x,i)=>x===v[i])).sort((a,b)=>a.p[axes[0]]-b.p[axes[0]]||a.p[axes[1]]-b.p[axes[1]]).forEach(s=>{const el=document.createElement('span');el.style.background=colors[s.c];face.append(el);});wrap.append(face);});const solved=normals.every(v=>new Set(stickers.filter(s=>s.n.every((x,i)=>x===v[i])).map(s=>s.c)).size===1);say((solved?'Solved · ':'')+moves+' face turns');}
+ ['U','D','R','L','F','B'].forEach((s,i)=>{btn(s,()=>turn(i));btn(s+"′",()=>turn(i,-1));});btn('Scramble',()=>{for(let i=0;i<15;i++)turn(Math.floor(Math.random()*6));moves=0;draw();});draw();
+},
+blocks(){
+ const w=10,h=20,field=Array.from({length:h},()=>Array(w).fill(0));const shapes=[[[1,1,1,1]],[[1,1],[1,1]],[[0,1,0],[1,1,1]],[[1,0],[1,0],[1,1]],[[0,1,1],[1,1,0]]];let shape,x,y,score=0,over=false,timer;
+ function fits(s,X,Y){return s.every((r,j)=>r.every((v,i)=>!v||(X+i>=0&&X+i<w&&Y+j<h&&Y+j>=0&&!field[Y+j][X+i])));}
+ function spawn(){shape=shapes[Math.floor(Math.random()*shapes.length)].map(r=>[...r]);x=4;y=0;if(!fits(shape,x,y)){over=true;clearInterval(timer);}}
+ function down(){if(over)return;if(fits(shape,x,y+1))y++;else{shape.forEach((r,j)=>r.forEach((v,i)=>{if(v)field[y+j][x+i]=1;}));for(let j=h-1;j>=0;j--)if(field[j].every(Boolean)){field.splice(j,1);field.unshift(Array(w).fill(0));score+=100;j++;}spawn();}draw();}
+ function move(d){if(!over&&fits(shape,x+d,y))x+=d;draw();}
+ function rotate(){if(over)return;const s=shape[0].map((_,i)=>shape.map(r=>r[i]).reverse());if(fits(s,x,y))shape=s;draw();}
+ function draw(){const g=grid(w,'life blocks');for(let j=0;j<h;j++)for(let i=0;i<w;i++)cell(g,'',()=>{},'Block '+i+','+j,field[j][i]?'alive':shape[j-y]?.[i-x]?'player':'');say(over?'Game over · Score '+score:'Score '+score);}
+ btn('←',()=>move(-1));btn('→',()=>move(1));btn('Rotate',rotate);btn('↓',down);btn('Start',()=>{if(!timer&&!over)timer=setInterval(down,500);});const key=e=>{const f={ArrowLeft:()=>move(-1),ArrowRight:()=>move(1),ArrowUp:rotate,ArrowDown:down}[e.key];if(f){e.preventDefault();f();}};document.addEventListener('keydown',key);dispose=()=>{clearInterval(timer);document.removeEventListener('keydown',key);};spawn();draw();
+},
+sudoku(){
+ const initial='530070000600195000098000060800060003400803001700020006060000280000419005000080079'.split('').map(Number),a=[...initial];let selected=-1;
+ function valid(i,v){return !a.some((n,j)=>j!==i&&n===v&&(Math.floor(i/9)===Math.floor(j/9)||i%9===j%9||(Math.floor(i/27)===Math.floor(j/27)&&Math.floor(i%9/3)===Math.floor(j%9/3))));}
+ function draw(){const g=grid(9,'sudoku');a.forEach((v,i)=>{const e=cell(g,v||'',()=>{if(!initial[i]){selected=i;draw();}},'Cell '+(i+1),initial[i]?'given':selected===i?'choice':'');if(v&&!valid(i,v))e.classList.add('conflict');});say(a.every((v,i)=>v&&valid(i,v))?'Solved!':'Select an empty cell and a number');}
+ function enter(v){if(selected>=0&&!initial[selected]){a[selected]=v;draw();}}for(let i=1;i<=9;i++)btn(String(i),()=>enter(i));btn('Erase',()=>enter(0));const key=e=>{if(/^[0-9]$/.test(e.key))enter(Number(e.key));};document.addEventListener('keydown',key);dispose=()=>document.removeEventListener('keydown',key);draw();
+},
+racing(){
+ const {ctx}=arena();let angle=0,r=95,speed=0,steer=0,laps=0,last=null,raf,done=false;
+ function frame(t){const dt=last===null?0:Math.min(.05,(t-last)/1000);last=t;if(!done){r=Math.max(65,Math.min(125,r+steer*dt*45));angle+=speed*dt/r;laps=Math.floor(angle/(2*Math.PI));if(laps>=3)done=true;}ctx.clearRect(0,0,500,300);for(const R of [60,95,130]){ctx.beginPath();ctx.arc(250,150,R,0,Math.PI*2);ctx.strokeStyle=R===95?'#334155':'#818cf8';ctx.stroke();}ctx.fillStyle='#22d3ee';ctx.fillRect(250+Math.cos(angle)*r-6,150+Math.sin(angle)*r-6,12,12);say(done?'Three laps completed!':'Lap '+(laps+1)+' / 3 · Speed '+Math.round(speed));if(!done)raf=requestAnimationFrame(frame);}
+ btn('Accelerate',()=>speed=Math.min(180,speed+30));btn('Brake',()=>speed=Math.max(0,speed-30));btn('Inner',()=>steer=-1);btn('Outer',()=>steer=1);btn('Straight',()=>steer=0);raf=requestAnimationFrame(frame);dispose=()=>cancelAnimationFrame(raf);
+},
+agent(){
+ const m=['........#...','#.####..#.#.','.....#....#.','.###.####.#.','...#......#.','##...####...','............'];const n=m[0].length;let p=0,q=83,over=false,timer;const dots=new Set([1,6,11,26,48,71,80]);
+ function draw(){const g=grid(n,'maze');m.forEach((r,y)=>[...r].forEach((v,x)=>{const i=y*n+x;cell(g,i===p?'●':i===q?'◆':dots.has(i)?'·':'',()=>move(i),'Cell '+i,v==='#'?'wall':i===p?'player':i===q?'goal':'');}));say(over?(dots.size?'Caught by agent':'All dots collected!'):'Dots remaining: '+dots.size);}
+ function check(){if(p===q||!dots.size){over=true;clearInterval(timer);}}
+ function move(i){if(over||i<0||i>=m.length*n||!L.adjacent(p,i,n)||m[Math.floor(i/n)][i%n]==='#')return;p=i;dots.delete(p);check();draw();}
+ function chase(){if(over)return;const route=L.bfs(m,q,p);if(route.length>1)q=route[1];check();draw();}
+ for(const [s,d]of[['↑',-n],['↓',n],['←',-1],['→',1]])btn(s,()=>move(p+d));btn('Start agent',()=>{if(!timer&&!over)timer=setInterval(chase,650);});const key=e=>{const d={ArrowUp:-n,ArrowDown:n,ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();move(p+d);}};document.addEventListener('keydown',key);dispose=()=>{clearInterval(timer);document.removeEventListener('keydown',key);};draw();
+}
+});
+
 for(const [id,[name]] of Object.entries(data)){const el=btn(name,()=>choose(id),$('games'));el.dataset.id=id;}
 $('reset').addEventListener('click',()=>choose(active));window.addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(data[id]&&active!==id)choose(id);});choose(data[location.hash.slice(1)]?location.hash.slice(1):active);

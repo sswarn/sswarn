@@ -214,25 +214,20 @@ Eight playable, original browser experiments and seven further game-design conce
 </tr>
 </table>
 
-### Game design concepts
+### Additional playable games
 
-Not yet playable.
+| Chess Intelligence | Light Trail | Twisty Polyhedron |
+| :---: | :---: | :---: |
+| [![Chess Intelligence](./assets/science/games/chess.svg)](https://sswarn.github.io/sswarn/scientific-lab/#chess) | [![Light Trail](./assets/science/games/trail.svg)](https://sswarn.github.io/sswarn/scientific-lab/#trail) | [![Twisty Polyhedron](./assets/science/games/twist.svg)](https://sswarn.github.io/sswarn/scientific-lab/#twist) |
 
-<table>
-<tr>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/chess.svg" alt="Chess analysis"/></td>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/trail.svg" alt="Light trail"/></td>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/twist.svg" alt="Twisty polyhedron"/></td>
-</tr>
-<tr>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/blocks.svg" alt="Shape packing"/></td>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/sudoku.svg" alt="Number constraints"/></td>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/racing.svg" alt="Vector racer"/></td>
-</tr>
-<tr>
-<td width="33%" align="center"><img width="100%" src="./assets/science/games/agent.svg" alt="Agent labyrinth"/></td>
-</tr>
-</table>
+| Shape Packing | Sudoku | Vector Racing |
+| :---: | :---: | :---: |
+| [![Shape Packing](./assets/science/games/blocks.svg)](https://sswarn.github.io/sswarn/scientific-lab/#blocks) | [![Sudoku](./assets/science/games/sudoku.svg)](https://sswarn.github.io/sswarn/scientific-lab/#sudoku) | [![Vector Racing](./assets/science/games/racing.svg)](https://sswarn.github.io/sswarn/scientific-lab/#racing) |
+
+| Agent Labyrinth |
+| :---: |
+| [![Agent Labyrinth](./assets/science/games/agent.svg)](https://sswarn.github.io/sswarn/scientific-lab/#agent) |
+
 ## GitHub Analytics Dashboard
 
 Automatically generated from visible GitHub contributions, public repository metadata and sampled public events. The dashboard refreshes on scheduled or manual successful workflow runs. Initial cards show a setup message rather than invented statistics.
