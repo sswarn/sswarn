@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const L=require('../docs/scientific-lab/logic.js');
+assert.equal(L.winner(['X','X','X','','','','','','']),'X');
+assert.equal(L.bestMove(['X','X','','O','','','','','']),2);
+assert.equal(L.bestMove(['O','O','','X','X','','','','']),2);
+assert.deepEqual(L.bfs(['...','##.','...'],0,8),[0,1,2,5,8]);
+assert.deepEqual(L.bfs(['.#','#.'],0,3),[]);
+assert.deepEqual(L.life([[0,0,0],[1,1,1],[0,0,0]]),[[0,1,0],[0,1,0],[0,1,0]]);
+const t=[[3,2,1],[],[]];assert.equal(L.transfer(t,0,2),true);assert.equal(L.transfer(t,0,2),false);assert.deepEqual(t,[[3,2],[],[1]]);
+assert.equal(L.adjacent(3,4,4),false);assert.equal(L.adjacent(4,8,4),true);
+console.log('11 algorithm checks passed.');
