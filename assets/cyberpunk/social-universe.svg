@@ -1,0 +1,426 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1000 760" width="1000" height="760">
+
+  <title>Swarn Sah - Cyberpunk Global Digital Network</title>
+  <desc>Eight social platforms orbiting a futuristic isometric AI processor.</desc>
+
+  <defs>
+
+    <radialGradient id="background">
+      <stop offset="0" stop-color="#172554"/>
+      <stop offset=".55" stop-color="#0b1028"/>
+      <stop offset="1" stop-color="#020617"/>
+    </radialGradient>
+
+    <linearGradient id="coreTop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67e8f9"/>
+      <stop offset=".45" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+
+    <linearGradient id="coreLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#164e63"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+
+    <linearGradient id="coreRight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#172554"/>
+      <stop offset="1" stop-color="#030712"/>
+    </linearGradient>
+
+    <radialGradient id="halo">
+      <stop stop-color="#22d3ee" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="35" height="35"
+             patternUnits="userSpaceOnUse">
+      <path d="M35 0H0V35" fill="none"
+            stroke="#22d3ee" stroke-opacity=".08"/>
+    </pattern>
+
+    <pattern id="stars" width="137" height="113"
+             patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="22" r="1" fill="#67e8f9" opacity=".5"/>
+      <circle cx="92" cy="62" r="1.5" fill="#a855f7" opacity=".5"/>
+      <circle cx="45" cy="96" r=".8" fill="#ffffff" opacity=".6"/>
+    </pattern>
+
+    <g id="platform">
+      <path d="M0 -42 82 0 0 42 -82 0Z"
+            fill="#172554" stroke="currentColor" stroke-width="1.5"/>
+
+      <path d="M-82 0 0 42 0 62 -82 20Z"
+            fill="#071021" stroke="currentColor"/>
+
+      <path d="M0 42 82 0 82 20 0 62Z"
+            fill="#1e1b4b" stroke="currentColor"/>
+
+      <rect x="-67" y="-35" width="134" height="62" rx="9"
+            fill="url(#panel)" stroke="currentColor" stroke-width="1.5"/>
+
+      <path d="M-55 -29H55" stroke="currentColor"
+            stroke-width="2" opacity=".7"/>
+
+      <circle cx="-56" cy="18" r="2" fill="currentColor"/>
+      <circle cx="56" cy="18" r="2" fill="currentColor"/>
+    </g>
+
+  </defs>
+
+  <!-- CYBERPUNK BACKGROUND -->
+
+  <rect width="1000" height="760" rx="25" fill="url(#background)"/>
+  <rect width="1000" height="760" rx="25" fill="url(#grid)"/>
+  <rect width="1000" height="760" rx="25" fill="url(#stars)"/>
+
+  <rect x="10" y="10" width="980" height="740" rx="20"
+        fill="none" stroke="#164e63"/>
+
+  <g fill="none" stroke="#22d3ee" stroke-width="2">
+    <path d="M25 115V25H175"/>
+    <path d="M825 25H975V115"/>
+    <path d="M25 645V735H175"/>
+    <path d="M825 735H975V645"/>
+  </g>
+
+  <!-- CINEMATIC HEADER -->
+
+  <g font-family="Verdana, Arial, sans-serif" text-anchor="middle">
+
+    <text x="500" y="48" font-size="13"
+          letter-spacing="7" fill="#22d3ee">
+      CYBERPUNK AI UNIVERSE
+    </text>
+
+    <text x="500" y="94" font-size="42"
+          font-weight="bold" letter-spacing="7"
+          fill="#ffffff" filter="url(#glow)">
+      SWARN SAH
+    </text>
+
+    <text x="500" y="122" font-size="14"
+          letter-spacing="5" fill="#a78bfa">
+      GLOBAL DIGITAL NETWORK
+    </text>
+
+  </g>
+
+  <!-- HOLOGRAPHIC ORBITAL SYSTEM -->
+
+  <ellipse cx="500" cy="380" rx="430" ry="270" fill="url(#halo)"/>
+
+  <g fill="none">
+
+    <ellipse cx="500" cy="380" rx="390" ry="220"
+             stroke="#22d3ee" stroke-opacity=".35"/>
+
+    <ellipse cx="500" cy="380" rx="330" ry="185"
+             stroke="#a855f7" stroke-dasharray="5 10"/>
+
+    <ellipse cx="500" cy="380" rx="260" ry="145"
+             stroke="#0891b2" stroke-opacity=".5"/>
+
+    <ellipse cx="500" cy="380" rx="190" ry="105"
+             stroke="#a855f7" stroke-opacity=".5"/>
+
+    <circle cx="500" cy="380" r="155"
+            stroke="#22d3ee" stroke-dasharray="3 13"
+            opacity=".6">
+      <animateTransform attributeName="transform"
+                        type="rotate"
+                        from="0 500 380"
+                        to="360 500 380"
+                        dur="40s"
+                        repeatCount="indefinite"/>
+    </circle>
+
+  </g>
+
+  <!-- NEURAL CONNECTIONS -->
+
+  <g fill="none" stroke-width="1.8" stroke-dasharray="6 9">
+
+    <path d="M500 380L500 190" stroke="#ff0033"/>
+    <path d="M500 380L785 245" stroke="#1877f2"/>
+    <path d="M500 380L870 380" stroke="#e4409f"/>
+    <path d="M500 380L785 515" stroke="#0a66c2"/>
+    <path d="M500 380L500 610" stroke="#a78bfa"/>
+    <path d="M500 380L215 515" stroke="#ea4335"/>
+    <path d="M500 380L130 380" stroke="#94a3b8"/>
+    <path d="M500 380L215 245" stroke="#25f4ee"/>
+
+    <animate attributeName="stroke-dashoffset"
+             from="0" to="-60" dur="4s"
+             repeatCount="indefinite"/>
+
+  </g>
+
+  <!-- ANIMATED DATA PARTICLES -->
+
+  <g filter="url(#glow)">
+
+    <circle r="4" fill="#ff0033">
+      <animateMotion path="M500 380L500 190"
+                     dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#1877f2">
+      <animateMotion path="M500 380L785 245"
+                     dur="3s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#e4409f">
+      <animateMotion path="M500 380L870 380"
+                     dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#0a66c2">
+      <animateMotion path="M500 380L785 515"
+                     dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#a78bfa">
+      <animateMotion path="M500 380L500 610"
+                     dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#ea4335">
+      <animateMotion path="M500 380L215 515"
+                     dur="3s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#ffffff">
+      <animateMotion path="M500 380L130 380"
+                     dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="4" fill="#25f4ee">
+      <animateMotion path="M500 380L215 245"
+                     dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+  </g>
+
+  <!-- CENTRAL 3D AI PROCESSOR -->
+
+  <g>
+
+    <ellipse cx="500" cy="475" rx="125" ry="35"
+             fill="#22d3ee" opacity=".12"/>
+
+    <path d="M500 410 630 480 500 550 370 480Z"
+          fill="#0891b2" fill-opacity=".13"
+          stroke="#22d3ee" stroke-width="1.5"/>
+
+    <path d="M500 420 610 480 500 540 390 480Z"
+          fill="none" stroke="#a855f7"
+          stroke-dasharray="5 7"/>
+
+    <g>
+      <animateTransform attributeName="transform"
+                        type="translate"
+                        values="0 0;0 -8;0 0"
+                        dur="5s" repeatCount="indefinite"/>
+
+      <path d="M500 260 610 320 500 380 390 320Z"
+            fill="url(#coreTop)"
+            stroke="#a5f3fc" stroke-width="2"/>
+
+      <path d="M390 320 500 380 500 480 390 420Z"
+            fill="url(#coreLeft)"
+            stroke="#22d3ee" stroke-width="2"/>
+
+      <path d="M500 380 610 320 610 420 500 480Z"
+            fill="url(#coreRight)"
+            stroke="#c084fc" stroke-width="2"/>
+
+      <path d="M500 276 580 320 500 364 420 320Z"
+            fill="#020617" fill-opacity=".25"
+            stroke="#67e8f9" stroke-width="1.5"/>
+
+      <text x="500" y="334"
+            font-family="Verdana" font-size="43"
+            font-weight="bold" text-anchor="middle"
+            fill="#ffffff" filter="url(#glow)">SS</text>
+
+      <text x="445" y="390"
+            font-family="Verdana" font-size="16"
+            font-weight="bold" text-anchor="middle"
+            fill="#67e8f9"
+            transform="rotate(29 445 390)">AI CORE</text>
+
+      <text x="555" y="390"
+            font-family="Verdana" font-size="15"
+            font-weight="bold" text-anchor="middle"
+            fill="#e9d5ff"
+            transform="rotate(-29 555 390)">ONLINE</text>
+
+      <circle cx="500" cy="450" r="5"
+              fill="#22d3ee" filter="url(#glow)">
+        <animate attributeName="opacity"
+                 values="1;.25;1" dur="2s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+  </g>
+
+  <!-- EIGHT SOCIAL MEDIA NODES -->
+
+  <g font-family="Verdana, Arial, sans-serif"
+     text-anchor="middle" font-weight="bold">
+
+    <!-- YOUTUBE -->
+
+    <g transform="translate(500 190)" color="#ff0033">
+      <use xlink:href="#platform"/>
+      <rect x="-19" y="-24" width="38" height="25" rx="7"
+            fill="#ff0033"/>
+      <path d="M-5 -18L9 -11 -5 -4Z" fill="white"/>
+      <text y="18" font-size="13" fill="#ffffff">YOUTUBE</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#ff4466">VIDEO NETWORK</text>
+    </g>
+
+    <!-- FACEBOOK -->
+
+    <g transform="translate(785 245)" color="#1877f2">
+      <use xlink:href="#platform"/>
+      <text y="0" font-size="32" fill="#1877f2">f</text>
+      <text y="18" font-size="13" fill="#ffffff">FACEBOOK</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#60a5fa">SOCIAL NETWORK</text>
+    </g>
+
+    <!-- INSTAGRAM -->
+
+    <g transform="translate(870 380)" color="#e4409f">
+      <use xlink:href="#platform"/>
+      <rect x="-14" y="-27" width="28" height="28" rx="8"
+            fill="none" stroke="#e4409f" stroke-width="3"/>
+      <circle cy="-13" r="6" fill="none"
+              stroke="#e4409f" stroke-width="2.5"/>
+      <circle cx="8" cy="-21" r="2" fill="#e4409f"/>
+      <text y="18" font-size="12" fill="#ffffff">INSTAGRAM</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#f472b6">CREATIVE MEDIA</text>
+    </g>
+
+    <!-- LINKEDIN -->
+
+    <g transform="translate(785 515)" color="#0a66c2">
+      <use xlink:href="#platform"/>
+      <rect x="-16" y="-29" width="32" height="32" rx="4"
+            fill="#0a66c2"/>
+      <text y="-3" font-size="24" fill="#ffffff">in</text>
+      <text y="18" font-size="13" fill="#ffffff">LINKEDIN</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#60a5fa">PROFESSIONAL</text>
+    </g>
+
+    <!-- GITHUB -->
+
+    <g transform="translate(500 610)" color="#a78bfa">
+      <use xlink:href="#platform"/>
+      <text y="0" font-size="25" fill="#c4b5fd">&lt;/&gt;</text>
+      <text y="18" font-size="13" fill="#ffffff">GITHUB</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#a78bfa">OPEN SOURCE</text>
+    </g>
+
+    <!-- GMAIL -->
+
+    <g transform="translate(215 515)" color="#ea4335">
+      <use xlink:href="#platform"/>
+      <path d="M-18 0V-24L0 -10 18 -24V0"
+            fill="none" stroke="#ea4335"
+            stroke-width="5" stroke-linejoin="round"/>
+      <text y="18" font-size="13" fill="#ffffff">GMAIL</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#f87171">COMMUNICATION</text>
+    </g>
+
+    <!-- X / TWITTER -->
+
+    <g transform="translate(130 380)" color="#94a3b8">
+      <use xlink:href="#platform"/>
+      <path d="M-12 -27L12 0M12 -27L-12 0"
+            stroke="#ffffff" stroke-width="3.5"/>
+      <text y="18" font-size="13" fill="#ffffff">X / TWITTER</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#cbd5e1">GLOBAL NETWORK</text>
+    </g>
+
+    <!-- TIKTOK -->
+
+    <g transform="translate(215 245)" color="#25f4ee">
+      <use xlink:href="#platform"/>
+      <path d="M4 -28V-6A8 8 0 1 1 -4 -14
+               M4 -28Q8 -16 17 -16"
+            stroke="#fe2c55" stroke-width="5"
+            fill="none" transform="translate(2 1)"/>
+      <path d="M4 -28V-6A8 8 0 1 1 -4 -14
+               M4 -28Q8 -16 17 -16"
+            stroke="#25f4ee" stroke-width="4"
+            fill="none"/>
+      <text y="18" font-size="13" fill="#ffffff">TIKTOK</text>
+      <text y="79" font-size="10" letter-spacing="2"
+            fill="#25f4ee">DIGITAL MEDIA</text>
+    </g>
+
+  </g>
+
+  <!-- SYSTEM STATUS PANELS -->
+
+  <g font-family="monospace" font-size="10">
+
+    <text x="40" y="148" fill="#22d3ee">SYS: AI_NETWORK</text>
+    <text x="40" y="164" fill="#94a3b8">NODES: 08</text>
+
+    <text x="960" y="148" fill="#22d3ee"
+          text-anchor="end">MODE: CYBERPUNK</text>
+    <text x="960" y="164" fill="#94a3b8"
+          text-anchor="end">EDITION: HYBRID</text>
+
+    <circle cx="44" cy="704" r="4" fill="#22d3ee">
+      <animate attributeName="opacity"
+               values="1;.2;1" dur="1.5s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <text x="56" y="708" fill="#22d3ee">NETWORK DESIGN</text>
+
+    <text x="960" y="708" fill="#a78bfa"
+          text-anchor="end">SWARN SAH // AI</text>
+
+  </g>
+
+  <!-- CINEMATIC FOOTER -->
+
+  <path d="M80 716H920" stroke="#334155"/>
+
+  <text x="500" y="739"
+        font-family="Verdana"
+        font-size="12" letter-spacing="4"
+        font-weight="bold" text-anchor="middle"
+        fill="#67e8f9">
+    CONNECT · COLLABORATE · INNOVATE
+  </text>
+
+</svg>
