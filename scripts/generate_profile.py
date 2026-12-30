@@ -5,7 +5,7 @@ from itertools import accumulate
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets/live'
-C='#00f5ff'; PURPLE='#d18bff'; MUTED='#9eafc6'; WHITE='#f1f5f9'
+C='#67e8f9'; PURPLE='#e879f9'; MUTED='#9eafc6'; WHITE='#f1f5f9'
 NAMES={'city':'3D Contribution City','calendar':'3D Contribution Calendar','metrics':'GitHub Metrics Dashboard','orb':'Animated Contribution Orbit','galaxy':'Contribution Galaxy','radar':'Programming Language Radar','timeline':'Developer Activity Timeline','streak':'GitHub Streak Dashboard','repositories':'Repository Analytics','clock':'Coding Activity Clock','milestones':'Engineering Milestones','opensource':'Public Contribution Activity','terminal':'Animated Developer Terminal'}
 
 def esc(x):return html.escape(str(x),quote=True)
@@ -38,7 +38,7 @@ def line(x,y,x2,y2,c='#32465f',w=1):return f'<line x1="{x}" y1="{y}" x2="{x2}" y
 def circle(x,y,r,c):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>'
 def poly(points,c,stroke='none'):return '<polygon points="'+' '.join(f'{x:.2f},{y:.2f}' for x,y in points)+f'" fill="{c}" stroke="{stroke}" stroke-width="1"/>'
 def wrap(title,sub,body,h=300):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {h}" role="img"><title>{esc(title)}</title><rect x="1" y="1" width="898" height="{h-2}" rx="20" fill="#101226" stroke="#4b3b72"/>{text(28,37,title,24,WHITE,bold=True)}{text(28,58,sub,12,MUTED)}{line(28,72,872,72)}{body}{line(28,h-34,872,h-34)}{text(28,h-14,"SWARN SAH / GITHUB ACTIVITY",11,C,bold=True)}{text(872,h-14,"Public-facing data | refreshed by GitHub Actions",10,MUTED,"end")}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {h}" role="img"><title>{esc(title)}</title><rect x="1" y="1" width="898" height="{h-2}" rx="20" fill="#0b1020" stroke="#a58a52"/>{text(28,37,title,24,WHITE,bold=True)}{text(28,58,sub,12,MUTED)}{line(28,72,872,72)}{body}{line(28,h-34,872,h-34)}{text(28,h-14,"SWARN SAH / GITHUB ACTIVITY",11,C,bold=True)}{text(872,h-14,"Public-facing data | refreshed by GitHub Actions",10,MUTED,"end")}</svg>'
 
 def barrows(items,x=40,y=95,w=790,delta=29):
     if not items:return text(x,y+20,'No data available in the visible sample.',16,MUTED)
